@@ -1,0 +1,8 @@
+# Python 3.12.16 (the project's .venv). Exact versions from `uv pip freeze --python .venv/bin/python` on 2026-12-13,
+# trimmed to the packages the scripts import (cv2, numpy, PIL, scipy, sklearn, torch).
+numpy==2.5.5
+opencv-python-headless==5.1.0.95
+pillow==13.0.0
+scikit-learn==1.10.0
+scipy==1.18.1
+torch==2.15.0

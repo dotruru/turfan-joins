@@ -1,0 +1,56 @@
+{
+ "n_shelf_numbers": 5559,
+ "all (as in hand.log)": {
+  "n": 365,
+  "first": 0.23835616438356164,
+  "top10": 0.4821917808219178,
+  "top50": 0.6958904109589041,
+  "top100": 0.7863013698630137,
+  "top200": 0.8547945205479452,
+  "median_place": 12.0
+ },
+ "partner on a separate photograph": {
+  "n": 337,
+  "first": 0.1661721068249258,
+  "top10": 0.43026706231454004,
+  "top50": 0.6617210682492581,
+  "top100": 0.7685459940652819,
+  "top200": 0.8427299703264095,
+  "median_place": 17.0
+ },
+ "partner shares a photograph": {
+  "n": 31,
+  "first": 1.0,
+  "top10": 1.0,
+  "top50": 1.0,
+  "top100": 1.0,
+  "top200": 1.0,
+  "median_place": 1.0
+ },
+ "random vectors (chance)": {
+  "n": 365,
+  "first": 0.0,
+  "top10": 0.005479452054794521,
+  "top50": 0.010958904109589041,
+  "top100": 0.019178082191780823,
+  "top200": 0.049315068493150684,
+  "median_place": 2273.0
+ },
+ "nearest shelf number (baseline)": {
+  "n": 337,
+  "first": 0.10979228486646884,
+  "top10": 0.258160237388724,
+  "top50": 0.4658753709198813,
+  "top100": 0.5756676557863502,
+  "median_place": 66.0
+ },
+ "strict_pairs": 38,
+ "strict_pairs_both_pieces_trained_on": 28,
+ "main_candidates_trained_on": {
+  "u2116": true,
+  "u1547": false,
+  "u2478": true,
+  "u2670": true,
+  "u3579": true
+ }
+}

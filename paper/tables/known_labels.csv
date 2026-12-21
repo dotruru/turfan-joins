@@ -1,0 +1,21 @@
+a,b,search,source,wording,grade,in_2008_key,training_role,note
+u0745,u0740,same-side,"VOHD 13,13 no. 053 (Raschmann 2000)",lassen sich im Bereich des Schnürlochkreises unmittelbar zusammensetzen,direct join stated,yes,positive,
+u0819,u2627,same-side,"VOHD 13,15 no. 754 (Raschmann 2005)",U 819 läßt sich unmittelbar an U 2627 anfügen,direct join stated,yes,positive,
+u2347,u2290,same-side,"VOHD 13,13 no. 195 (Raschmann 2000)",unmittelbar zusammensetzen lassen,direct join stated,yes,positive,
+u2884,u0884,same-side,KOHD digital record 00000454 (archived copy); not in print,Nur U 884 und U 2884 lassen sich unmittelbar zusammensetzen,direct join stated,no,negative,"VOHD 13,17 no. 107 has only U 1773 + U 884, which do not touch"
+u2615,u2557,same-side,KOHD digital record 00001911 (archived copy),U 2557 ... lässt sich unmittelbar mit U 2615 zusammensetzen,direct join stated,no,negative,join by P. Zieme according to the record
+u2072,u1213,same-side,"VOHD 13,18 no. #200 (Wilkens 2010)","U 1213 bildet den linken Teil, woran sich U 2072 anschließt",joinable; neighbours; shared lines,no,negative,five-piece leaf
+u1035,u1032,same-side,"VOHD 13,18 no. 22 (Wilkens 2010)","zusammensetzbare Bruchstücke, von denen U 1035 den linken und U 1032 den rechten Teil bildet",joinable; neighbours; shared lines,no,negative,
+u1087,u1212,same-side,"VOHD 13,18 no. 197 (Wilkens 2010)","zwei ... Bruchstücke, die ... zusammensetzbar sind",joinable; neighbours; shared lines,no,negative,
+u1699,u0760,same-side,"VOHD 13,18 no. 64 (Wilkens 2010)","Drei Stücke (U 1702, U 1699 und U 760) sind direkt zusammensetzbar",direct join stated for the group of three,no,negative,that these two of the three touch is read from the layout
+u1697,u1800,same-side,"VOHD 13,18 no. #306 (Wilkens 2010)","zusammensetzen lassen, wobei ... U 1800 den mittleren und U 1697 den rechten Teil bildet",joinable; neighbours; shared lines,no,negative,
+u5473,u5402,same-side,"Zieme 2000 (TDA 10) p. 68; VOHD 13,12 nos. 235, 236 (Özertural 2021)",die letzten vier Zeilen von U 5402 direkt mit den ersten vier Zeilen von U 5473 zusammensetzen lassen,direct join stated,no,negative,"the catalogue (no. 235, footnote) says the last four lines of U 5402 can be put together with the first four of U 5473, citing Zieme; ""direkt"" is Zieme's word"
+u6344,u2557,same-side,"VOHD 13,14 no. 239; KOHD record 00001911",two different works (Golden Light Sutra book IV; Lotus Sutra book 5),contradicted,no,negative,WRONG
+u0992,u1204,same-side,"VOHD 13,18 nos. #196 and 192 (Wilkens 2010)","U 1204 is on folio 64, U 992 on folio 65, each with its page number preserved",contradicted,no,negative,WRONG: neighbouring leaves
+u2063,u1190,cross-side,"VOHD 13,18 no. #196 (Wilkens 2010)",sodann U 2063 und schließlich U 1190 anfügen lassen,joinable; neighbours; shared lines,no,not in training,
+u1081,u1004ae,cross-side,"VOHD 13,18 no. #174 (Wilkens 2010)",Zwischen beiden Stücken sind die kleinen ... Bruchstücke U 1004e und U 1081 einzufügen,same leaf; directness not stated,no,not in training,sub-piece very probably U 1004e (by size); their one shared line is printed with a gap
+u0743,u1209,cross-side,"VOHD 13,18 no. #210 (Wilkens 2010)",Hieran schließt sich U 1209 an,joinable; neighbours; shared lines,no,not in training,least explicit wording of the set
+u1802,u1796,cross-side,"VOHD 13,18 no. 134 (Wilkens 2010)","zusammensetzen lassen. U 1802 bildet den linken, U 1796 den rechten Teil",joinable; neighbours; shared lines,no,not in training,
+u1044,u1204,cross-side,"VOHD 13,18 no. 192 (Wilkens 2010)","U 1204 bildet den linken, U 1044 den darauf folgenden Teil",joinable; neighbours; shared lines,no,not in training,
+u1044,u1200,cross-side,"VOHD 13,18 no. 192 (Wilkens 2010)","Es schließen sich U 1200, U 1009 und U 1211 an",joinable; neighbours; shared lines,no,not in training,same leaf as the row above; the two share one line
+u0992,u1215,cross-side,"VOHD 13,18 no. #196 (Wilkens 2010)","U 1215 bildet den linken Teil, woran sich U 992 anschließt",joinable; neighbours; shared lines,no,not in training,same leaf as U 2063 + U 1190

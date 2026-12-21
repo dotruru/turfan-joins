@@ -1,0 +1,811 @@
+[
+ {
+  "module": "back",
+  "guard": true,
+  "toplevel": [],
+  "status": "ok",
+  "seconds": 0.9,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "back_decoy",
+  "guard": true,
+  "toplevel": [],
+  "status": "ok",
+  "seconds": 0.9,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "big",
+  "guard": true,
+  "toplevel": [
+   "4:Expr"
+  ],
+  "status": "ok",
+  "seconds": 0.6,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "circlefit",
+  "guard": false,
+  "toplevel": [],
+  "status": "ok",
+  "seconds": 0.2,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "clean",
+  "guard": true,
+  "toplevel": [
+   "2:Expr"
+  ],
+  "status": "ok",
+  "seconds": 0.1,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "control",
+  "guard": false,
+  "toplevel": [
+   "4:Assign",
+   "4:Assign",
+   "4:Assign",
+   "4:Assign",
+   "4:Assign",
+   "4:Assign",
+   "5:Assign",
+   "5:Assign",
+   "5:Assign",
+   "5:Assign",
+   "6:For",
+   "7:Expr",
+   "7:Expr",
+   "8:For",
+   "9:Assign",
+   "9:Assign",
+   "9:Expr",
+   "10:For"
+  ],
+  "status": "SKIPPED",
+  "why": "no guard: loads join_decoy1.pkl and ranked1.pkl (2.5 GB each) and writes data/ranked_decoy.pkl"
+ },
+ {
+  "module": "crawl",
+  "guard": false,
+  "toplevel": [
+   "4:Assign",
+   "4:Expr",
+   "4:Expr",
+   "13:Assign",
+   "20:With",
+   "23:Expr",
+   "23:Expr",
+   "31:With",
+   "36:Expr",
+   "36:Expr"
+  ],
+  "status": "SKIPPED",
+  "why": "downloads the archive at import (no __main__ guard)"
+ },
+ {
+  "module": "cross",
+  "guard": true,
+  "toplevel": [
+   "6:Expr"
+  ],
+  "status": "ok",
+  "seconds": 0.9,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "crossrep",
+  "guard": false,
+  "toplevel": [
+   "6:Assign",
+   "6:Assign",
+   "7:Assign",
+   "10:For",
+   "13:Assign",
+   "14:Assign",
+   "15:Expr",
+   "16:Assign",
+   "17:For",
+   "19:For",
+   "23:For",
+   "31:Expr"
+  ],
+  "status": "ok",
+  "seconds": 2.3,
+  "out": "360 cross-side pairs hold on both faces; 12 with total over 15.0 ; first search had 26 over 15.0\n0 u2063 side 2 + u1190 side 1 | lines off parallel +0.2 / -0.5 deg | total 39.7 | contact 82 / 81 mm | second face off 0.4 mm | strokes 2 6 | hand place 9  \n1 u1081 side 1 + u1004ae side 2 | lines off pa",
+  "err": ""
+ },
+ {
+  "module": "crossview",
+  "guard": true,
+  "toplevel": [],
+  "status": "ok",
+  "seconds": 0.6,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "faces",
+  "guard": true,
+  "toplevel": [],
+  "status": "ok",
+  "seconds": 0.9,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "feat",
+  "guard": true,
+  "toplevel": [
+   "3:Expr"
+  ],
+  "status": "ok",
+  "seconds": 0.2,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "fig",
+  "guard": true,
+  "toplevel": [
+   "4:Expr",
+   "5:Assign",
+   "7:For"
+  ],
+  "status": "ok",
+  "seconds": 0.7,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "fig3",
+  "guard": true,
+  "toplevel": [
+   "6:Assign"
+  ],
+  "status": "ok",
+  "seconds": 0.6,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "fillmask",
+  "guard": false,
+  "toplevel": [],
+  "status": "ok",
+  "seconds": 0.2,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "fine",
+  "guard": false,
+  "toplevel": [],
+  "status": "ok",
+  "seconds": 0.6,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "front2",
+  "guard": true,
+  "toplevel": [],
+  "status": "ok",
+  "seconds": 0.9,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "geom",
+  "guard": true,
+  "toplevel": [],
+  "status": "ok",
+  "seconds": 0.6,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "hand",
+  "guard": true,
+  "toplevel": [
+   "5:Assign"
+  ],
+  "status": "ok",
+  "seconds": 0.5,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "join2",
+  "guard": true,
+  "toplevel": [
+   "2:Expr"
+  ],
+  "status": "ok",
+  "seconds": 0.6,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "joinlayers",
+  "guard": false,
+  "toplevel": [],
+  "status": "ok",
+  "seconds": 0.6,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "key",
+  "guard": false,
+  "toplevel": [
+   "2:Assign",
+   "2:Assign",
+   "2:Assign",
+   "4:For",
+   "6:Expr",
+   "6:Expr",
+   "7:Expr"
+  ],
+  "status": "SKIPPED",
+  "why": "no guard: reads data/bemerkungen.htm and writes data/key_remarks.json"
+ },
+ {
+  "module": "kohd",
+  "guard": false,
+  "toplevel": [
+   "3:Assign",
+   "4:For",
+   "9:For",
+   "21:Expr"
+  ],
+  "status": "SKIPPED",
+  "why": "downloads catalogue records from web.archive.org at import (no guard)"
+ },
+ {
+  "module": "kread",
+  "guard": true,
+  "toplevel": [
+   "5:For"
+  ],
+  "status": "ok",
+  "seconds": 0.2,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "laid",
+  "guard": true,
+  "toplevel": [
+   "5:Expr"
+  ],
+  "status": "ok",
+  "seconds": 0.1,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "leak",
+  "guard": false,
+  "toplevel": [
+   "5:Assign",
+   "5:Assign",
+   "5:Assign",
+   "6:Assign",
+   "6:Assign",
+   "7:For",
+   "9:Expr",
+   "11:Assign",
+   "12:For",
+   "26:For",
+   "30:Assign",
+   "30:Assign",
+   "30:Expr"
+  ],
+  "status": "SKIPPED",
+  "why": "no guard: loads pages.pkl (5.5 GB) at import (reads only, prints)"
+ },
+ {
+  "module": "linecal",
+  "guard": false,
+  "toplevel": [
+   "12:Assign",
+   "12:Expr",
+   "13:Assign",
+   "13:Expr",
+   "14:Expr",
+   "15:For"
+  ],
+  "status": "SKIPPED",
+  "why": "no guard: loads ranked1.pkl and ranked_decoy.pkl (2.5 GB each) and writes data/linecal.pkl"
+ },
+ {
+  "module": "linedir",
+  "guard": true,
+  "toplevel": [],
+  "status": "ok",
+  "seconds": 0.2,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "lines",
+  "guard": true,
+  "toplevel": [],
+  "status": "ok",
+  "seconds": 0.6,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "lit",
+  "guard": true,
+  "toplevel": [
+   "6:For"
+  ],
+  "status": "ok",
+  "seconds": 0.0,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "look",
+  "guard": true,
+  "toplevel": [],
+  "status": "ok",
+  "seconds": 0.6,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "lost2",
+  "guard": true,
+  "toplevel": [],
+  "status": "ok",
+  "seconds": 0.6,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "match",
+  "guard": true,
+  "toplevel": [
+   "4:Assign",
+   "12:Assign",
+   "12:Assign"
+  ],
+  "status": "ok",
+  "seconds": 0.6,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "mirror",
+  "guard": true,
+  "toplevel": [],
+  "status": "ok",
+  "seconds": 0.6,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "openpairs",
+  "guard": true,
+  "toplevel": [
+   "4:Assign"
+  ],
+  "status": "ok",
+  "seconds": 0.6,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "openpairs2",
+  "guard": true,
+  "toplevel": [],
+  "status": "ok",
+  "seconds": 0.6,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "partners",
+  "guard": false,
+  "toplevel": [
+   "3:Assign",
+   "3:Assign",
+   "4:Delete",
+   "5:Assign",
+   "5:Expr",
+   "6:Assign",
+   "7:For",
+   "10:Expr",
+   "11:For"
+  ],
+  "status": "SKIPPED",
+  "why": "no guard: loads strong.pkl (4 GB) and ranked1.pkl (2.5 GB) and writes data/partners.pkl"
+ },
+ {
+  "module": "parts",
+  "guard": true,
+  "toplevel": [
+   "5:Assign"
+  ],
+  "status": "ok",
+  "seconds": 0.5,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "pieces",
+  "guard": false,
+  "toplevel": [],
+  "status": "ok",
+  "seconds": 0.0,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "place",
+  "guard": true,
+  "toplevel": [
+   "5:Assign",
+   "6:Assign"
+  ],
+  "status": "ok",
+  "seconds": 1.0,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "rec2",
+  "guard": true,
+  "toplevel": [],
+  "status": "ok",
+  "seconds": 0.2,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "recs",
+  "guard": false,
+  "toplevel": [
+   "4:For"
+  ],
+  "status": "ok",
+  "seconds": 0.2,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "recut",
+  "guard": true,
+  "toplevel": [
+   "3:Expr"
+  ],
+  "status": "ok",
+  "seconds": 0.6,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "report2",
+  "guard": true,
+  "toplevel": [
+   "7:Expr",
+   "18:Assign",
+   "19:For",
+   "21:Assign"
+  ],
+  "status": "ok",
+  "seconds": 0.7,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "rescore",
+  "guard": true,
+  "toplevel": [
+   "4:Expr"
+  ],
+  "status": "ok",
+  "seconds": 0.5,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "rescore2",
+  "guard": true,
+  "toplevel": [
+   "3:Expr"
+  ],
+  "status": "ok",
+  "seconds": 0.5,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "ribpairs",
+  "guard": true,
+  "toplevel": [],
+  "status": "ok",
+  "seconds": 0.2,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "ribs",
+  "guard": true,
+  "toplevel": [],
+  "status": "ok",
+  "seconds": 0.2,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "ring",
+  "guard": false,
+  "toplevel": [],
+  "status": "ok",
+  "seconds": 0.2,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "ring2",
+  "guard": true,
+  "toplevel": [
+   "10:Expr"
+  ],
+  "status": "ok",
+  "seconds": 0.6,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "rule",
+  "guard": true,
+  "toplevel": [
+   "6:Expr"
+  ],
+  "status": "ok",
+  "seconds": 0.6,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "samebook",
+  "guard": true,
+  "toplevel": [
+   "3:Assign",
+   "3:Assign",
+   "4:Assign",
+   "6:For",
+   "11:Assign",
+   "12:For",
+   "13:Expr"
+  ],
+  "status": "ok",
+  "seconds": 0.0,
+  "out": "159 entries with a manuscript; 18 manuscripts with 2+ entries",
+  "err": ""
+ },
+ {
+  "module": "seg",
+  "guard": true,
+  "toplevel": [
+   "4:Assign"
+  ],
+  "status": "ok",
+  "seconds": 0.2,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "show",
+  "guard": true,
+  "toplevel": [],
+  "status": "ok",
+  "seconds": 0.6,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "slim",
+  "guard": false,
+  "toplevel": [
+   "4:Assign",
+   "5:For",
+   "6:For"
+  ],
+  "status": "SKIPPED",
+  "why": "no guard: loads pages.pkl (5.5 GB) and writes data/side1.pkl, data/side2.pkl"
+ },
+ {
+  "module": "small",
+  "guard": false,
+  "toplevel": [
+   "3:Assign",
+   "3:Assign",
+   "4:For",
+   "6:Expr",
+   "7:Expr"
+  ],
+  "status": "SKIPPED",
+  "why": "no guard: loads strong.pkl (4 GB) and writes data/top.pkl"
+ },
+ {
+  "module": "spine",
+  "guard": true,
+  "toplevel": [],
+  "status": "ok",
+  "seconds": 0.6,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "stack4",
+  "guard": true,
+  "toplevel": [],
+  "status": "ok",
+  "seconds": 1.0,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "strong",
+  "guard": false,
+  "toplevel": [
+   "6:Assign",
+   "7:For",
+   "10:Assign",
+   "10:Expr",
+   "10:Expr",
+   "11:For",
+   "19:Expr",
+   "20:For"
+  ],
+  "status": "SKIPPED",
+  "why": "no guard: loads checked.pkl (4 GB), writes data/strong.pkl and contact sheets"
+ },
+ {
+  "module": "strong2",
+  "guard": true,
+  "toplevel": [],
+  "status": "ok",
+  "seconds": 0.0,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "three",
+  "guard": false,
+  "toplevel": [],
+  "status": "ok",
+  "seconds": 0.6,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "tint",
+  "guard": false,
+  "toplevel": [],
+  "status": "ok",
+  "seconds": 0.2,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "top",
+  "guard": false,
+  "toplevel": [
+   "4:Assign",
+   "4:Assign",
+   "5:For",
+   "6:Expr"
+  ],
+  "status": "ERROR",
+  "seconds": 0.6,
+  "out": "",
+  "err": "IndexError: list index out of range"
+ },
+ {
+  "module": "train",
+  "guard": true,
+  "toplevel": [
+   "1:Expr",
+   "4:Assign"
+  ],
+  "status": "ok",
+  "seconds": 0.6,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "truth",
+  "guard": true,
+  "toplevel": [
+   "3:Assign",
+   "3:Assign",
+   "3:Assign",
+   "4:For"
+  ],
+  "status": "ok",
+  "seconds": 0.0,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "two",
+  "guard": false,
+  "toplevel": [
+   "5:Assign",
+   "5:Assign",
+   "6:For",
+   "10:Expr",
+   "10:Expr",
+   "10:Expr"
+  ],
+  "status": "SKIPPED",
+  "why": "no guard: loads strong.pkl (4 GB) at import, then needs command-line arguments"
+ },
+ {
+  "module": "two2",
+  "guard": false,
+  "toplevel": [
+   "6:Assign",
+   "7:For",
+   "10:If",
+   "14:Assign",
+   "14:Assign",
+   "15:Assign",
+   "15:Assign",
+   "15:Assign",
+   "16:For",
+   "17:For",
+   "24:Expr"
+  ],
+  "status": "SKIPPED",
+  "why": "no guard: loads strong2.pkl (3.9 GB) at import, then needs command-line arguments"
+ },
+ {
+  "module": "view",
+  "guard": true,
+  "toplevel": [],
+  "status": "ok",
+  "seconds": 0.6,
+  "out": "",
+  "err": ""
+ },
+ {
+  "module": "vohd",
+  "guard": false,
+  "toplevel": [
+   "2:Assign",
+   "2:Assign",
+   "2:Assign",
+   "3:For",
+   "8:Expr",
+   "9:Assign",
+   "10:For",
+   "12:Assign",
+   "13:Expr",
+   "14:Expr",
+   "14:Expr"
+  ],
+  "status": "ERROR",
+  "seconds": 0.0,
+  "out": "",
+  "err": "FileNotFoundError: [Errno 2] No such file or directory: 'data/vohd_u.txt'"
+ }
+]

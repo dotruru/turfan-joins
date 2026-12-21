@@ -1,0 +1,96 @@
+{
+ "ink<0.55": {
+  "whole_tail_mm": [
+   6.25,
+   8.125
+  ],
+  "whole_tail_rows": [
+   446,
+   461,
+   510
+  ],
+  "whole_tail_end_to_crack_mm": 0.75,
+  "whole_tail_width_last_mm": 0.625,
+  "whole_tail_width_mid": 1.375,
+  "cut_tail_mm": [
+   6.375,
+   6.625
+  ],
+  "cut_tail_rows": [
+   486,
+   488,
+   538
+  ],
+  "cut_tail_width": 1.375,
+  "bare_mm": [
+   6.5,
+   8.75
+  ],
+  "bare_width": 1.375,
+  "bare_rows": [
+   541,
+   592,
+   610
+  ],
+  "gap_along_line_mm": 0.25,
+  "sideways_left_edge_mm": 0.1875,
+  "across_tear_mm": [
+   13.125,
+   15.625
+  ]
+ },
+ "ink<0.7": {
+  "whole_tail_mm": [
+   6.125,
+   7.875
+  ],
+  "whole_tail_rows": [
+   449,
+   463,
+   511
+  ],
+  "whole_tail_end_to_crack_mm": 0.625,
+  "whole_tail_width_last_mm": 1.0,
+  "whole_tail_width_mid": 2.3125,
+  "cut_tail_mm": [
+   6.5,
+   6.875
+  ],
+  "cut_tail_rows": [
+   484,
+   487,
+   538
+  ],
+  "cut_tail_width": 1.6875,
+  "bare_mm": [
+   6.375,
+   8.75
+  ],
+  "bare_width": 1.75,
+  "bare_rows": [
+   541,
+   591,
+   610
+  ],
+  "gap_along_line_mm": 0.25,
+  "sideways_left_edge_mm": 0.375,
+  "across_tear_mm": [
+   13.125,
+   15.875
+  ]
+ },
+ "complete_word_by_eye": {
+  "tail_rows": [
+   [
+    408,
+    417
+   ],
+   510
+  ],
+  "tail_mm": [
+   11.625,
+   12.75
+  ],
+  "note": "edge rule fails on a stain; start of tail set by eye; ends 0.6 to 0.75 mm before a crack in the paper"
+ }
+}

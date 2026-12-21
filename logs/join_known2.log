@@ -1,0 +1,36 @@
+6308 pieces
+256 pairs to try, 256 of them known
+  size 256 2 115 pairs turn 0 1 s
+  size 256 2 115 pairs turn -4 1 s
+  size 256 2 115 pairs turn 4 1 s
+  size 512 2 132 pairs turn 0 2 s
+  size 512 2 132 pairs turn -4 3 s
+  size 512 2 132 pairs turn 4 3 s
+256 for a close look 30 s
+done 33 s 250 measured; [(0.5, 9), (0.8, 7), (0.9, 4), (0.95, 2), (0.98, 0)]
+0 u0650 u0596 0.955 L 13 ink -0.14 known None
+1 u0652 u0595 0.955 L 16 ink 0.17 known None
+2 u3233 u3459 0.933 L 18 ink 0.0 known None
+3 u3351 u3459 0.932 L 14 ink 0.0 known None
+4 u0960 u0925 0.874 L 18 ink 0.0 known None
+5 u5368 u5367u5399u6068 0.847 L 10 ink 0.0 known None
+6 u0930 u0927 0.825 L 20 ink 0.0 known None
+7 u2561 u2545 0.622 L 37 ink 0.91 known None
+8 u5971 u5968 0.568 L 9 ink -0.1 known None
+9 u2923 u2941 0.488 L 28 ink 0.72 known None
+10 u0673 u0616 0.393 L 32 ink 0.0 known None
+11 u0829 u0785 0.356 L 46 ink 0.22 known None
+12 u3589 u2841 0.288 L 30 ink 1.0 known None
+13 u2336 u2292 0.282 L 40 ink 0.0 known None
+14 u3044 u3133 0.28 L 39 ink 0.09 known None
+15 u3168 u3170 0.277 L 75 ink 0.0 known None
+16 u0682 u0648 0.258 L 24 ink -0.4 known None
+17 u2941 u2901 0.173 L 17 ink -0.26 known None
+18 u3574 u3253ac 0.119 L 44 ink 0.0 known None
+19 u0745 u0740 0.113 L 68 ink 0.65 known None
+20 u0819 u2627 0.107 L 55 ink 0.57 known None
+21 u1050 u1097 0.098 L 10 ink 0.7 known None
+22 u0925 u0960 0.091 L 17 ink 0.32 known None
+23 u3054 u2717 0.091 L 17 ink 0.0 known None
+24 u1227 u6488 0.081 L 36 ink 0.22 known None
+../.venv/bin/python join2.py 2 known  56.45s user 4.43s system 175% cpu 34.631 total

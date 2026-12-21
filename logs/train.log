@@ -1,0 +1,28 @@
+1659 source pieces
+stage 1: 600 first 0.52 top10 0.74 top25 0.8
+stage 1 195 s
+stage 2 232 s 15111
+after close-up: right one first 0.89 top3 0.94
+  sure>0.5: 498 proposals, 0.94 right, finds 0.78 of all tears
+  sure>0.8: 417 proposals, 0.98 right, finds 0.68 of all tears
+  sure>0.9: 352 proposals, 0.99 right, finds 0.58 of all tears
+  sure>0.95: 298 proposals, 1.00 right, finds 0.49 of all tears
+  sure>0.98: 213 proposals, 1.00 right, finds 0.35 of all tears
+medians  true / wrong
+  L           28.00   20.50
+  Lall        29.75   26.25
+  Lw          23.69   18.25
+  gap          0.24    0.22
+  gsd          0.33    0.48
+  opp          0.90    0.88
+  per          0.35    0.22
+  ov           0.00    0.44
+  inkr         0.40    0.00
+  inkz         1.20    0.00
+  inkboth      2.40    0.53
+  inkone       5.02    5.32
+  strokes      2.00    2.00
+  bend         1.01    0.98
+  chord       26.56   17.67
+  merit       17.59   12.60
+  s1          23.08   18.60

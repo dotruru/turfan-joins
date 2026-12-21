@@ -1,0 +1,17 @@
+13401 pieces kept 5587 signatures
+5128 manuscript pieces to learn from; 470 signatures held out
+1000 4.583 666 s
+  handwriting among 5558 | tested 365 | first 0.145 top10 0.307 top50 0.488 top200 0.707 median place 53
+2000 4.233 1403 s
+  handwriting among 5558 | tested 365 | first 0.178 top10 0.4 top50 0.592 top200 0.784 median place 23
+3000 4.029 2131 s
+  handwriting among 5558 | tested 365 | first 0.208 top10 0.433 top50 0.636 top200 0.789 median place 18
+4000 3.844 2865 s
+  handwriting among 5558 | tested 365 | first 0.211 top10 0.438 top50 0.649 top200 0.825 median place 16
+5000 3.7 3599 s
+  handwriting among 5558 | tested 365 | first 0.225 top10 0.455 top50 0.682 top200 0.827 median place 14
+6000 3.627 4333 s
+  handwriting among 5558 | tested 365 | first 0.227 top10 0.46 top50 0.677 top200 0.83 median place 15
+handwriting, final among 5559 | tested 365 | first 0.238 top10 0.482 top50 0.696 top200 0.855 median place 12
+pure chance among 5559 | tested 365 | first 0.0 top10 0.005 top50 0.011 top200 0.049 median place 2273
+done

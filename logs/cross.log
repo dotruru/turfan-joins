@@ -1,0 +1,95 @@
+12917 pieces 0 s
+1101130 cross-side pairs to try
+  size 256 1 261127 pairs turn 0 52 s
+  size 256 1 261127 pairs turn -4 102 s
+  size 256 1 261127 pairs turn 4 153 s
+  size 256 2 422793 pairs turn 0 260 s
+  size 256 2 422793 pairs turn -4 369 s
+  size 256 2 422793 pairs turn 4 482 s
+  size 512 2 398197 pairs turn 0 987 s
+  size 512 2 398197 pairs turn -4 1523 s
+  size 512 2 398197 pairs turn 4 2052 s
+304536 for a close look 2058 s
+295793 measured 5140 s; score over 0: 2643
+5875 second-face fits for 3818 pairs
+done 5377 s; 429 pairs hold on both faces; total over 15: 24 over 10: 35
+0 u2063 side 2 + u1190 side 1 | total 39.7 | L 82 / 81 mm | off 0.4 mm | strokes 2 6  | hand place 9
+1 u2063 side 1 + u1190 side 2 | total 39.7 | L 81 / 82 mm | off 0.4 mm | strokes 6 2  | hand place 9
+2 u1081 side 1 + u1004ae side 2 | total 32.6 | L 57 / 55 mm | off 1.3 mm | strokes 3 1  | hand place 1
+3 u1081 side 2 + u1004ae side 1 | total 32.6 | L 55 / 57 mm | off 1.3 mm | strokes 1 3  | hand place 1
+4 u2670 side 1 + u2478 side 2 | total 32.5 | L 51 / 50 mm | off 0.9 mm | strokes 4 7  | hand place 0
+5 u2670 side 2 + u2478 side 1 | total 32.5 | L 50 / 51 mm | off 0.9 mm | strokes 7 4  | hand place 0
+6 u0743 side 1 + u1209 side 2 | total 29.1 | L 58 / 65 mm | off 1.3 mm | strokes 4 6  | hand place 4
+7 u0743 side 2 + u1209 side 1 | total 29.1 | L 65 / 58 mm | off 1.3 mm | strokes 6 4  | hand place 4
+8 u6144 side 1 + u5393 side 2 | total 26.5 | L 53 / 42 mm | off 3.6 mm | strokes 5 2  | hand place 0
+9 u6144 side 2 + u5393 side 1 | total 26.5 | L 42 / 53 mm | off 3.6 mm | strokes 2 5  | hand place 0
+10 u1315 side 2 + u1314 side 1 | total 25.3 | L 66 / 60 mm | off 2.9 mm | strokes 4 6  | hand place 35
+11 u1315 side 1 + u1314 side 2 | total 25.3 | L 60 / 66 mm | off 2.9 mm | strokes 6 4  | hand place 35
+12 u1802 side 1 + u1796 side 2 | total 24.4 | L 98 / 75 mm | off 0.5 mm | strokes 5 3  | hand place 1
+13 u1802 side 2 + u1796 side 1 | total 24.4 | L 75 / 98 mm | off 0.5 mm | strokes 3 5  | hand place 1
+14 u1044 side 1 + u1204 side 2 | total 23.1 | L 71 / 72 mm | off 1.4 mm | strokes 2 0  | hand place 5
+15 u1044 side 2 + u1204 side 1 | total 23.1 | L 72 / 71 mm | off 1.4 mm | strokes 0 2  | hand place 5
+16 u3738 side 1 + u3709 side 2 | total 18.5 | L 49 / 43 mm | off 2.8 mm | strokes 4 3  | hand place 7
+17 u3738 side 2 + u3709 side 1 | total 18.5 | L 43 / 49 mm | off 2.8 mm | strokes 3 4  | hand place 7
+18 u1044 side 2 + u1200 side 1 | total 17.4 | L 82 / 46 mm | off 1.8 mm | strokes 8 3  | hand place 10
+19 u1044 side 1 + u1200 side 2 | total 17.4 | L 46 / 82 mm | off 1.8 mm | strokes 3 8  | hand place 10
+20 u0992 side 2 + u1215 side 1 | total 17.2 | L 61 / 62 mm | off 1.6 mm | strokes 4 5  | hand place 15
+21 u0992 side 1 + u1215 side 2 | total 17.2 | L 62 / 61 mm | off 1.6 mm | strokes 5 4  | hand place 15
+22 u6560 side 1 + u0764 side 2 | total 15.0 | L 29 / 30 mm | off 1.0 mm | strokes 2 1  | hand place 69
+23 u6560 side 2 + u0764 side 1 | total 15.0 | L 30 / 29 mm | off 1.0 mm | strokes 1 2  | hand place 69
+24 u1009 side 1 + u1200 side 2 | total 14.8 | L 61 / 36 mm | off 0.5 mm | strokes 5 3  | hand place 8
+25 u5581 side 1 + u5801 side 2 | total 14.7 | L 85 / 81 mm | off 1.1 mm | strokes 7 6  | hand place 0
+26 u5581 side 2 + u5801 side 1 | total 14.7 | L 81 / 85 mm | off 1.1 mm | strokes 6 7  | hand place 0
+27 u3803 side 1 + u3807 side 2 | total 14.3 | L 43 / 43 mm | off 1.0 mm | strokes 4 2  | hand place 4
+28 u1324 side 2 + u1209 side 1 | total 12.4 | L 56 / 54 mm | off 3.3 mm | strokes 6 3  | hand place 3
+29 u1324 side 1 + u1209 side 2 | total 12.4 | L 54 / 56 mm | off 3.3 mm | strokes 3 6  | hand place 3
+30 u1019 side 2 + u1016 side 1 | total 12.0 | L 46 / 46 mm | off 0.6 mm | strokes 3 1  | hand place 2
+31 u6561 side 2 + u1735 side 1 | total 11.6 | L 37 / 34 mm | off 0.7 mm | strokes 1 3  | hand place 17
+32 u6561 side 1 + u1735 side 2 | total 11.6 | L 34 / 37 mm | off 0.7 mm | strokes 3 1  | hand place 17
+33 u1324 side 2 + u1085 side 1 | total 11.0 | L 34 / 54 mm | off 2.8 mm | strokes 4 3  | hand place 75
+34 u1324 side 1 + u1085 side 2 | total 11.0 | L 54 / 34 mm | off 2.8 mm | strokes 3 4  | hand place 75
+35 u6190 side 2 + u5857ab side 1 | total 9.6 | L 47 / 44 mm | off 2.6 mm | strokes 7 7  | hand place 0
+36 u6190 side 1 + u5857ab side 2 | total 9.6 | L 44 / 47 mm | off 2.6 mm | strokes 7 7  | hand place 0
+37 u6402 side 2 + u2927 side 1 | total 9.6 | L 28 / 29 mm | off 0.6 mm | strokes 1 2  | hand place 35
+38 u6402 side 1 + u2927 side 2 | total 9.6 | L 29 / 28 mm | off 0.6 mm | strokes 2 1  | hand place 35
+39 u1084 side 2 + u1009 side 1 | total 8.9 | L 30 / 41 mm | off 1.8 mm | strokes 1 1  | hand place 84
+40 u1202 side 1 + u1449 side 2 | total 8.7 | L 32 / 32 mm | off 0.9 mm | strokes 1 1  | hand place 30
+41 u1202 side 2 + u1449 side 1 | total 8.7 | L 32 / 32 mm | off 0.9 mm | strokes 1 1  | hand place 30
+42 u1720 side 2 + u1656 side 1 | total 8.5 | L 32 / 32 mm | off 1.2 mm | strokes 4 2  | hand place 29
+43 u1720 side 1 + u1656 side 2 | total 8.5 | L 32 / 32 mm | off 1.2 mm | strokes 2 4  | hand place 29
+44 u1733 side 2 + u1171 side 1 | total 8.4 | L 35 / 34 mm | off 0.4 mm | strokes 1 1  | hand place 64
+45 u0908 side 2 + u2875 side 1 | total 8.2 | L 50 / 37 mm | off 0.7 mm | strokes 4 5  | hand place 3
+46 u0908 side 1 + u2875 side 2 | total 8.2 | L 37 / 50 mm | off 0.7 mm | strokes 5 4  | hand place 3
+47 u2336 side 2 + u2292 side 1 | total 8.1 | L 43 / 29 mm | off 0.8 mm | strokes 3 3 | KNOWN | hand place 18
+48 u2336 side 1 + u2292 side 2 | total 8.1 | L 29 / 43 mm | off 0.8 mm | strokes 3 3 | KNOWN | hand place 18
+49 u4925 side 1 + u3137 side 2 | total 7.9 | L 29 / 32 mm | off 3.0 mm | strokes 1 0  | hand place 80
+50 u2826 side 1 + u0831 side 2 | total 7.6 | L 30 / 29 mm | off 1.7 mm | strokes 2 1  | hand place 42
+51 u1051ag side 1 + u1148ab side 2 | total 7.2 | L 35 / 38 mm | off 1.6 mm | strokes 3 2  | hand place 3
+52 u1051ag side 2 + u1148ab side 1 | total 7.2 | L 38 / 35 mm | off 1.6 mm | strokes 2 3  | hand place 3
+53 u6852 side 1 + u6848 side 2 | total 7.2 | L 32 / 31 mm | off 0.9 mm | strokes 3 2  | hand place 3
+54 u6852 side 2 + u6848 side 1 | total 7.2 | L 31 / 32 mm | off 0.9 mm | strokes 2 3  | hand place 3
+55 u1078 side 2 + u0992 side 1 | total 7.1 | L 29 / 44 mm | off 2.2 mm | strokes 2 2  | hand place 16
+56 u1078 side 1 + u0992 side 2 | total 7.1 | L 44 / 29 mm | off 2.2 mm | strokes 2 2  | hand place 16
+57 u3711 side 1 + u3768 side 2 | total 7.0 | L 52 / 42 mm | off 2.1 mm | strokes 2 2  | hand place 39
+58 u1723 side 1 + u1787 side 2 | total 6.8 | L 42 / 42 mm | off 0.6 mm | strokes 0 0  | hand place 23
+59 u1723 side 2 + u1787 side 1 | total 6.8 | L 42 / 42 mm | off 0.6 mm | strokes 0 0  | hand place 23
+60 u1051ag side 1 + u0415 side 2 | total 6.8 | L 30 / 32 mm | off 2.5 mm | strokes 2 4  | hand place 15
+61 u2390 side 1 + u1921 side 2 | total 6.1 | L 30 / 28 mm | off 0.5 mm | strokes 1 1  | hand place 98
+62 u5200 side 1 + u2792 side 2 | total 6.1 | L 50 / 53 mm | off 1.1 mm | strokes 3 10  | hand place 6
+63 u5200 side 2 + u2792 side 1 | total 6.1 | L 53 / 50 mm | off 1.1 mm | strokes 10 3  | hand place 6
+64 u1051ag side 2 + u1148ab side 1 | total 5.9 | L 44 / 48 mm | off 0.4 mm | strokes 5 7  | hand place 3
+65 u1051ag side 1 + u1148ab side 2 | total 5.9 | L 48 / 44 mm | off 0.4 mm | strokes 7 5  | hand place 3
+66 u5725 side 2 + u5748 side 1 | total 5.3 | L 50 / 48 mm | off 4.0 mm | strokes 2 6  | hand place 2
+67 u2214 side 2 + u1028 side 1 | total 5.3 | L 44 / 34 mm | off 1.2 mm | strokes 5 2  | hand place 58
+68 u2214 side 1 + u1028 side 2 | total 5.3 | L 34 / 44 mm | off 1.2 mm | strokes 2 5  | hand place 58
+69 u0230ac side 2 + u0183 side 1 | total 5.2 | L 30 / 29 mm | off 1.1 mm | strokes 1 3  | hand place 39
+70 u1051ag side 2 + u1025 side 1 | total 5.2 | L 28 / 30 mm | off 0.2 mm | strokes 2 1  | hand place 30
+71 u1996 side 2 + u1509 side 1 | total 5.1 | L 32 / 34 mm | off 3.0 mm | strokes 2 3  | hand place 17
+72 u1996 side 1 + u1509 side 2 | total 5.1 | L 34 / 32 mm | off 3.0 mm | strokes 3 2  | hand place 17
+73 u1809ac side 1 + u1617 side 2 | total 5.1 | L 32 / 32 mm | off 3.7 mm | strokes 1 2  | hand place 16
+74 u1809ac side 2 + u1617 side 1 | total 5.1 | L 32 / 32 mm | off 3.7 mm | strokes 2 1  | hand place 16
+75 u1087 side 1 + u1204 side 2 | total 4.5 | L 46 / 64 mm | off 0.9 mm | strokes 2 4  | hand place 9
+76 u1087 side 2 + u1204 side 1 | total 4.5 | L 64 / 46 mm | off 0.9 mm | strokes 4 2  | hand place 9
+77 u3523 side 1 + u2815 side 2 | total 4.4 | L 36 / 28 mm | off 0.3 mm | strokes 1 3  | hand place 17
+78 u5165 side 1 + u3397 side 2 | total 4.2 | L 44 / 48 mm | off 2.2 mm | strokes 2 1  | hand place 40
+79 u5165 side 2 + u3397 side 1 | total 4.2 | L 48 / 44 mm | off 2.2 mm | strokes 1 2  | hand place 40

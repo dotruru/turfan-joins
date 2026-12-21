@@ -1,0 +1,199 @@
+{
+ "rivals_first_search": {
+  "u1547": {
+   "n": 49,
+   "best": [
+    [
+     1.6878324637620565,
+     "u1101",
+     21.75
+    ],
+    [
+     0.9793008190035835,
+     "u2248",
+     26.75
+    ],
+    [
+     -0.6764521495113307,
+     "u1477",
+     24.25
+    ]
+   ]
+  },
+  "u2116": {
+   "n": 50,
+   "best": [
+    [
+     -0.351582889132942,
+     "u0732",
+     28.25
+    ],
+    [
+     -0.5557997517358331,
+     "u2105",
+     30.25
+    ],
+    [
+     -1.3111649793164837,
+     "u2899",
+     17.25
+    ]
+   ]
+  }
+ },
+ "cross_right_pairs_in_first_search": {
+  "u2063+u1190": [
+   -25.688129336399363,
+   false
+  ],
+  "u1081+u1004ae": [
+   -15.719665214307906,
+   false
+  ],
+  "u0743+u1209": null,
+  "u1802+u1796": [
+   -11.44181186079624,
+   false
+  ],
+  "u1044+u1204": [
+   -6.020076204436828,
+   false
+  ],
+  "u1044+u1200": null,
+  "u0992+u1215": null
+ },
+ "mirror_test": {
+  "real": {
+   "checked": 3000,
+   "with_second_fit": 2858,
+   "in_mirror_place": 1154,
+   "share": 0.40377886634009796,
+   "both_contacts_28mm": 488,
+   "of_those_in_mirror_place": 357,
+   "share_long": 0.7315573770491803,
+   "turn_ok_share": 0.777816655003499
+  },
+  "control": {
+   "checked": 3000,
+   "with_second_fit": 2815,
+   "in_mirror_place": 799,
+   "share": 0.2838365896980462,
+   "both_contacts_28mm": 320,
+   "of_those_in_mirror_place": 212,
+   "share_long": 0.6625,
+   "turn_ok_share": 0.7161634103019539
+  }
+ },
+ "neutral_handwriting": {
+  "real": {
+   "over15": 25,
+   "over10": 31,
+   "between10and15": 6,
+   "contact_under45_over10": 13,
+   "contact_under45_over15": 7,
+   "contact_35to45_over10": 7,
+   "contact_45plus_over10": 18,
+   "max": 38.29922453776519
+  },
+  "control": {
+   "over15": 0,
+   "over10": 8,
+   "between10and15": 8,
+   "contact_under45_over10": 7,
+   "contact_under45_over15": 0,
+   "contact_35to45_over10": 6,
+   "contact_45plus_over10": 1,
+   "max": 14.884622841474332
+  }
+ },
+ "u2116_u1547": {
+  "first_face_neutral": 6.41446236448094,
+  "second_face_neutral": 11.399075575185933,
+  "control_first_face_neutral_above": 51,
+  "real_first_face_neutral_above_in_top3000": 102
+ },
+ "real_over15_long_failing_mirror": 0,
+ "fitted_joins": [
+  {
+   "pair": "U 740 + U 745",
+   "second_face_checked": true,
+   "off_mm": 0.9827606931980005,
+   "min_contact": 52.25,
+   "total": 29.137349784893917,
+   "strict": true
+  },
+  {
+   "pair": "U 806 + U 2843",
+   "second_face_checked": true,
+   "off_mm": 25.991066499787628,
+   "min_contact": 10.25,
+   "total": -17.14326517466141,
+   "strict": false
+  },
+  {
+   "pair": "U 819 + U 2627",
+   "second_face_checked": true,
+   "off_mm": 1.257606746589757,
+   "min_contact": 55.25,
+   "total": 23.69800789461641,
+   "strict": true
+  },
+  {
+   "pair": "U 825 + U 2927",
+   "second_face_checked": true,
+   "off_mm": 88.34084344479194,
+   "min_contact": 7.0,
+   "total": -32.30991983639296,
+   "strict": false
+  },
+  {
+   "pair": "U 885 + U 2944",
+   "second_face_checked": true,
+   "off_mm": 37.43844620364913,
+   "min_contact": 33.0,
+   "total": -3.8628989882298264,
+   "strict": false
+  },
+  {
+   "pair": "U 1227 + U 6488",
+   "second_face_checked": true,
+   "off_mm": 1.3971378470276272,
+   "min_contact": 30.5,
+   "total": 8.326690831221665,
+   "strict": false
+  },
+  {
+   "pair": "U 1252 + U 2766",
+   "second_face_checked": true,
+   "off_mm": 2.3689393987488843,
+   "min_contact": 22.75,
+   "total": 10.286058505822133,
+   "strict": false
+  },
+  {
+   "pair": "U 1443 + U 1496",
+   "second_face_checked": true,
+   "off_mm": 1.575199884481193,
+   "min_contact": 34.0,
+   "total": -2.9947751773815483,
+   "strict": false
+  },
+  {
+   "pair": "U 2290 + U 2347",
+   "second_face_checked": true,
+   "off_mm": 0.9226166906726275,
+   "min_contact": 57.0,
+   "total": 18.091703175586225,
+   "strict": true
+  },
+  {
+   "pair": "U 3044 + U 3133",
+   "second_face_checked": true,
+   "off_mm": 2.039930205162197,
+   "min_contact": 26.75,
+   "total": 9.092240570572947,
+   "strict": false
+  }
+ ],
+ "fitted_joins_passing_strict": 3
+}

@@ -1,0 +1,9 @@
+3665 train 325 held out; bank {2: 436, 3: 705}
+500 0.2445 262 s
+1000 0.1364 558 s
+1500 0.1067 830 s
+2000 0.0893 1081 s
+2500 0.067 1387 s
+3000 0.0643 1680 s
+plain share right: background, page, label, ruler [0.983 0.993 0.941 0.23 ]
+with pasted stickers share right: background, page, label, ruler [0.976 0.984 0.968 0.873]

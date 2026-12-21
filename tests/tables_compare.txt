@@ -1,0 +1,14 @@
+circle.json: 119 values compared, 0 differ beyond 1e-06
+colour.json: 54 values compared, 0 differ beyond 1e-06
+control.json: 200 values compared, 0 differ beyond 1e-06
+extra.json: 129 values compared, 0 differ beyond 1e-06
+hand.json: 42 values compared, 0 differ beyond 1e-06
+known.csv: identical (4471 / 4471 bytes)
+known_labels.csv: identical (4117 / 4117 bytes)
+loo.json: 46 values compared, 0 differ beyond 1e-06
+pose.json: 40 values compared, 0 differ beyond 1e-06
+slim.json: 467225 values compared, 0 differ beyond 1e-06
+strict_cross.csv: identical (770 / 770 bytes)
+strict_first.csv: identical (1660 / 1660 bytes)
+stroke.json: 54 values compared, 0 differ beyond 1e-06
+files that differ: 0

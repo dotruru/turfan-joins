@@ -1,0 +1,14 @@
+0 573 19 s
+2000 3030 155 s
+4000 5367 286 s
+6000 7661 398 s
+8000 9660 507 s
+10000 11852 645 s
+12000 13941 775 s
+14000 16742 882 s
+14251 photos 16742 pieces {'noscale': 464, 'name': 613, 'photos without a page': 1122}
+side 1 signatures 5854 known pairs 265 of 330
+side 2 signatures 5827 known pairs 257 of 330
+side None signatures 6171 known pairs 277 of 330
+seen on both sides: overlap percentiles [0.   0.38 0.6  0.8  0.94] share above .8 0.495 below .5 0.157
+done 924 s
